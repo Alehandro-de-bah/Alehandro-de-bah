@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi there, I'm Aleksey Bahurov 👋
+# Hi, I'm Aleksey Bahurov 👋
 
-**2nd-year student at [Peter the Great St. Petersburg Polytechnic University](www.spbstu.ru) (SPbPU)**
+**2nd-year student at [Peter the Great St. Petersburg Polytechnic University](https://spbstu.ru) (SPbPU)**
 *Learning systems programming and modern C++ — one project at a time.*
 
 </div>
@@ -25,6 +25,8 @@
 
 <img src="https://cdn.simpleicons.org/c" title="C" alt="C" height="48" />&nbsp;
 <img src="https://cdn.simpleicons.org/cplusplus" title="C++" alt="C++" height="48" />&nbsp;
+<img src="https://cdn.simpleicons.org/go" title="Go" alt="Go" height="48" />&nbsp;
+<img src="assets/java.png" title="Java" alt="Java" height="48" />&nbsp;
 <img src="assets/cmake.png" title="CMake / CTest" alt="CMake" height="48" />&nbsp;
 <img src="assets/boost.png" title="Boost" alt="Boost" height="48" />&nbsp;
 <img src="assets/google.png" title="Google Test" alt="Google Test" height="48" />&nbsp;
@@ -32,7 +34,7 @@
 <img src="https://cdn.simpleicons.org/llvm" title="Clang / clang-format" alt="Clang" height="48" />&nbsp;
 <img src="assets/clangd.png" title="clangd" alt="clangd" height="48" />&nbsp;
 <img src="https://cdn.simpleicons.org/gnubash" title="Bash" alt="Bash" height="48" />&nbsp;
-<img src="https://cdn.simpleicons.org/docker" title="Docker" alt="Docker" height="48" />&nbsp;
+<img src="assets/docker.png" title="Docker" alt="Docker" height="48" />&nbsp;
 <img src="https://cdn.simpleicons.org/linux" title="Linux" alt="Linux" height="48" />&nbsp;
 <img src="https://cdn.simpleicons.org/ubuntu" title="WSL (Ubuntu)" alt="WSL" height="48" />&nbsp;
 <img src="https://cdn.simpleicons.org/git" title="Git" alt="Git" height="48" />&nbsp;
@@ -45,7 +47,7 @@
 <details>
 <summary>What's what</summary>
 
-**Languages:** C, C++, Bash, Assembly (x86), RISC-V
+**Languages:** C, C++, Go, Java, Bash, Assembly (x86), RISC-V
 
 **Compilers & build:** GCC, Clang, CMake, CTest
 
